@@ -35,13 +35,13 @@ Este proyecto es una implementación básica del juego de cartas Blackjack (21).
    cargo build --release
    ```
 
-3. Ejecuta el juego:
+3. Ejecuta el juego en el terminal:
+   ```bash
+   blackack
+   ```
+   O directamente:
    ```bash
    cargo run
-   ```
-   O directamente el binario:
-   ```bash
-   ./target/release/blackjack
    ```
 
 ## Uso
