@@ -26,7 +26,7 @@ Este proyecto es una implementación básica del juego de cartas Blackjack (21).
 
 1. Clona el repositorio:
    ```bash
-   git clone <url-del-repositorio>
+   git clone https://github.com/JaviMGG/blackjack
    cd blackjack
    ```
 
