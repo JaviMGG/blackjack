@@ -30,14 +30,15 @@ Este proyecto es una implementación básica del juego de cartas Blackjack (21).
    cd blackjack
    ```
 
-2. Construye el proyecto:
+2. Construye el proyecto en instalalo en tu linux:
    ```bash
    cargo build --release
+   cargo install --path .
    ```
 
 3. Ejecuta el juego en el terminal:
    ```bash
-   blackack
+   blackjack
    ```
    O directamente:
    ```bash
